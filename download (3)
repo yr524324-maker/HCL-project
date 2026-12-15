@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
+*.log
+# Large raw dataset downloads (keep the bundled demo CSVs, ignore full Kaggle dumps)
+data/spotify_tracks_raw.csv

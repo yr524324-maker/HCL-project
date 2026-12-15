@@ -1,0 +1,11 @@
+# STILL (stillu.netlify.app) — modified demo deploy config.
+# Drag-and-drop the app/ folder (or stillu-modified-netlify.zip) in Netlify,
+# or connect the GitHub repo and set the publish directory to app/.
+[build]
+  publish = "."
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    Referrer-Policy = "strict-origin-when-cross-origin"
